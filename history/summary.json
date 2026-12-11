@@ -12,9 +12,9 @@
     "uptimeYear": "98.86%",
     "time": 1331,
     "timeDay": 1490,
-    "timeWeek": 1495,
+    "timeWeek": 1542,
     "timeMonth": 1495,
-    "timeYear": 1338,
+    "timeYear": 1339,
     "dailyMinutesDown": {
       "2025-12-12": 40,
       "2025-12-16": 227,
@@ -58,9 +58,9 @@
     "uptimeYear": "99.03%",
     "time": 647,
     "timeDay": 1229,
-    "timeWeek": 1186,
+    "timeWeek": 1243,
     "timeMonth": 1223,
-    "timeYear": 722,
+    "timeYear": 723,
     "dailyMinutesDown": {
       "2025-12-12": 39,
       "2025-12-16": 227,
@@ -99,9 +99,9 @@
     "uptimeYear": "99.19%",
     "time": 677,
     "timeDay": 1128,
-    "timeWeek": 1222,
+    "timeWeek": 1279,
     "timeMonth": 1271,
-    "timeYear": 763,
+    "timeYear": 764,
     "dailyMinutesDown": {
       "2025-12-12": 39,
       "2025-12-16": 226,
@@ -135,9 +135,9 @@
     "uptimeYear": "99.20%",
     "time": 538,
     "timeDay": 1214,
-    "timeWeek": 1091,
+    "timeWeek": 1144,
     "timeMonth": 1140,
-    "timeYear": 625,
+    "timeYear": 626,
     "dailyMinutesDown": {
       "2025-12-12": 38,
       "2025-12-16": 226,
@@ -171,7 +171,7 @@
     "uptimeYear": "99.31%",
     "time": 658,
     "timeDay": 797,
-    "timeWeek": 907,
+    "timeWeek": 945,
     "timeMonth": 848,
     "timeYear": 673,
     "dailyMinutesDown": {
@@ -204,7 +204,7 @@
     "uptimeYear": "99.11%",
     "time": 616,
     "timeDay": 798,
-    "timeWeek": 751,
+    "timeWeek": 785,
     "timeMonth": 768,
     "timeYear": 631,
     "dailyMinutesDown": {
@@ -240,9 +240,9 @@
     "uptimeYear": "99.30%",
     "time": 1780,
     "timeDay": 2024,
-    "timeWeek": 2068,
+    "timeWeek": 2139,
     "timeMonth": 2234,
-    "timeYear": 1888,
+    "timeYear": 1890,
     "dailyMinutesDown": {
       "2025-12-12": 36,
       "2025-12-16": 224,
@@ -274,9 +274,9 @@
     "uptimeYear": "99.39%",
     "time": 588,
     "timeDay": 756,
-    "timeWeek": 621,
+    "timeWeek": 650,
     "timeMonth": 681,
-    "timeYear": 587,
+    "timeYear": 588,
     "dailyMinutesDown": {
       "2025-12-12": 36,
       "2025-12-16": 223,
@@ -305,7 +305,7 @@
     "uptimeYear": "99.12%",
     "time": 564,
     "timeDay": 658,
-    "timeWeek": 672,
+    "timeWeek": 697,
     "timeMonth": 719,
     "timeYear": 586,
     "dailyMinutesDown": {
@@ -338,7 +338,7 @@
     "uptimeYear": "99.46%",
     "time": 678,
     "timeDay": 980,
-    "timeWeek": 748,
+    "timeWeek": 782,
     "timeMonth": 793,
     "timeYear": 695,
     "dailyMinutesDown": {
@@ -367,9 +367,9 @@
     "uptimeYear": "96.53%",
     "time": 1197,
     "timeDay": 1019,
-    "timeWeek": 999,
+    "timeWeek": 1006,
     "timeMonth": 1033,
-    "timeYear": 1162,
+    "timeYear": 1163,
     "dailyMinutesDown": {
       "2025-12-12": 34,
       "2025-12-16": 222,
@@ -417,9 +417,9 @@
     "uptimeYear": "99.24%",
     "time": 743,
     "timeDay": 982,
-    "timeWeek": 990,
+    "timeWeek": 1015,
     "timeMonth": 897,
-    "timeYear": 743,
+    "timeYear": 744,
     "dailyMinutesDown": {
       "2025-12-12": 34,
       "2025-12-16": 221,
@@ -451,7 +451,7 @@
     "uptimeYear": "99.48%",
     "time": 639,
     "timeDay": 766,
-    "timeWeek": 631,
+    "timeWeek": 663,
     "timeMonth": 648,
     "timeYear": 563,
     "dailyMinutesDown": {
@@ -471,10 +471,10 @@
     "url": "frohnmeyer-wds.de",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "mail-smtp",
-    "status": "up",
+    "status": "down",
     "uptime": "99.10%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "79.58%",
+    "uptimeDay": "99.94%",
+    "uptimeWeek": "81.68%",
     "uptimeMonth": "86.98%",
     "uptimeYear": "98.64%",
     "time": 126,
@@ -503,7 +503,8 @@
       "2026-12-02": 360,
       "2026-12-04": 698,
       "2026-12-09": 305,
-      "2026-12-08": 934
+      "2026-12-08": 934,
+      "2026-12-11": 1
     }
   },
   {
@@ -519,7 +520,7 @@
     "uptimeYear": "99.66%",
     "time": 425,
     "timeDay": 512,
-    "timeWeek": 471,
+    "timeWeek": 492,
     "timeMonth": 482,
     "timeYear": 429,
     "dailyMinutesDown": {
@@ -542,7 +543,7 @@
     "uptimeYear": "99.85%",
     "time": 289,
     "timeDay": 345,
-    "timeWeek": 317,
+    "timeWeek": 332,
     "timeMonth": 316,
     "timeYear": 295,
     "dailyMinutesDown": {
