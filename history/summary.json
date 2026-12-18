@@ -12,7 +12,7 @@
     "uptimeYear": "98.91%",
     "time": 1336,
     "timeDay": 1819,
-    "timeWeek": 1651,
+    "timeWeek": 1630,
     "timeMonth": 1529,
     "timeYear": 1348,
     "dailyMinutesDown": {
@@ -56,7 +56,7 @@
     "uptimeYear": "99.08%",
     "time": 662,
     "timeDay": 1501,
-    "timeWeek": 1352,
+    "timeWeek": 1346,
     "timeMonth": 1257,
     "timeYear": 745,
     "dailyMinutesDown": {
@@ -95,7 +95,7 @@
     "uptimeYear": "99.24%",
     "time": 693,
     "timeDay": 1494,
-    "timeWeek": 1316,
+    "timeWeek": 1312,
     "timeMonth": 1270,
     "timeYear": 785,
     "dailyMinutesDown": {
@@ -129,7 +129,7 @@
     "uptimeYear": "99.25%",
     "time": 554,
     "timeDay": 1122,
-    "timeWeek": 1184,
+    "timeWeek": 1157,
     "timeMonth": 1132,
     "timeYear": 647,
     "dailyMinutesDown": {
@@ -163,7 +163,7 @@
     "uptimeYear": "99.36%",
     "time": 663,
     "timeDay": 1159,
-    "timeWeek": 953,
+    "timeWeek": 969,
     "timeMonth": 890,
     "timeYear": 678,
     "dailyMinutesDown": {
@@ -187,14 +187,14 @@
     "icon": "https://icons.duckduckgo.com/ip3/ci.frohnmeyer-wds.de.ico",
     "slug": "woodpecker",
     "status": "up",
-    "uptime": "98.00%",
+    "uptime": "98.01%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.16%",
     "time": 621,
     "timeDay": 678,
-    "timeWeek": 835,
+    "timeWeek": 840,
     "timeMonth": 777,
     "timeYear": 635,
     "dailyMinutesDown": {
@@ -228,7 +228,7 @@
     "uptimeYear": "99.35%",
     "time": 1808,
     "timeDay": 2475,
-    "timeWeek": 2321,
+    "timeWeek": 2308,
     "timeMonth": 2260,
     "timeYear": 1906,
     "dailyMinutesDown": {
@@ -260,7 +260,7 @@
     "uptimeYear": "99.43%",
     "time": 590,
     "timeDay": 850,
-    "timeWeek": 773,
+    "timeWeek": 750,
     "timeMonth": 696,
     "timeYear": 593,
     "dailyMinutesDown": {
@@ -289,7 +289,7 @@
     "uptimeYear": "99.17%",
     "time": 569,
     "timeDay": 658,
-    "timeWeek": 802,
+    "timeWeek": 780,
     "timeMonth": 735,
     "timeYear": 593,
     "dailyMinutesDown": {
@@ -320,7 +320,7 @@
     "uptimeYear": "99.51%",
     "time": 683,
     "timeDay": 803,
-    "timeWeek": 942,
+    "timeWeek": 893,
     "timeMonth": 808,
     "timeYear": 702,
     "dailyMinutesDown": {
@@ -347,7 +347,7 @@
     "uptimeYear": "96.57%",
     "time": 1189,
     "timeDay": 1287,
-    "timeWeek": 1056,
+    "timeWeek": 1052,
     "timeMonth": 1017,
     "timeYear": 1170,
     "dailyMinutesDown": {
@@ -395,7 +395,7 @@
     "uptimeYear": "99.29%",
     "time": 745,
     "timeDay": 978,
-    "timeWeek": 872,
+    "timeWeek": 874,
     "timeMonth": 911,
     "timeYear": 748,
     "dailyMinutesDown": {
@@ -427,7 +427,7 @@
     "uptimeYear": "99.53%",
     "time": 642,
     "timeDay": 957,
-    "timeWeek": 729,
+    "timeWeek": 737,
     "timeMonth": 680,
     "timeYear": 567,
     "dailyMinutesDown": {
@@ -445,15 +445,15 @@
     "url": "frohnmeyer-wds.de",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "mail-smtp",
-    "status": "down",
-    "uptime": "98.82%",
-    "uptimeDay": "99.94%",
-    "uptimeWeek": "71.40%",
-    "uptimeMonth": "82.62%",
-    "uptimeYear": "98.07%",
+    "status": "up",
+    "uptime": "98.79%",
+    "uptimeDay": "72.16%",
+    "uptimeWeek": "70.12%",
+    "uptimeMonth": "81.70%",
+    "uptimeYear": "97.99%",
     "time": 127,
-    "timeDay": 155,
-    "timeWeek": 137,
+    "timeDay": 150,
+    "timeWeek": 135,
     "timeMonth": 131,
     "timeYear": 128,
     "dailyMinutesDown": {
@@ -481,7 +481,7 @@
       "2026-12-13": 608,
       "2026-12-15": 945,
       "2026-12-16": 644,
-      "2026-12-18": 1
+      "2026-12-18": 401
     }
   },
   {
@@ -497,7 +497,7 @@
     "uptimeYear": "99.71%",
     "time": 427,
     "timeDay": 521,
-    "timeWeek": 512,
+    "timeWeek": 500,
     "timeMonth": 497,
     "timeYear": 432,
     "dailyMinutesDown": {
@@ -518,7 +518,7 @@
     "uptimeYear": "99.89%",
     "time": 290,
     "timeDay": 376,
-    "timeWeek": 358,
+    "timeWeek": 339,
     "timeMonth": 328,
     "timeYear": 297,
     "dailyMinutesDown": {
