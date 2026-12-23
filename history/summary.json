@@ -12,7 +12,7 @@
     "uptimeYear": "99.02%",
     "time": 1341,
     "timeDay": 1456,
-    "timeWeek": 1636,
+    "timeWeek": 1623,
     "timeMonth": 1561,
     "timeYear": 1353,
     "dailyMinutesDown": {
@@ -55,7 +55,7 @@
     "uptimeYear": "99.19%",
     "time": 670,
     "timeDay": 1155,
-    "timeWeek": 1229,
+    "timeWeek": 1218,
     "timeMonth": 1254,
     "timeYear": 758,
     "dailyMinutesDown": {
@@ -93,7 +93,7 @@
     "uptimeYear": "99.35%",
     "time": 701,
     "timeDay": 1244,
-    "timeWeek": 1289,
+    "timeWeek": 1262,
     "timeMonth": 1274,
     "timeYear": 799,
     "dailyMinutesDown": {
@@ -126,7 +126,7 @@
     "uptimeYear": "99.35%",
     "time": 562,
     "timeDay": 1084,
-    "timeWeek": 1140,
+    "timeWeek": 1119,
     "timeMonth": 1137,
     "timeYear": 660,
     "dailyMinutesDown": {
@@ -159,7 +159,7 @@
     "uptimeYear": "99.47%",
     "time": 666,
     "timeDay": 842,
-    "timeWeek": 867,
+    "timeWeek": 856,
     "timeMonth": 878,
     "timeYear": 683,
     "dailyMinutesDown": {
@@ -189,7 +189,7 @@
     "uptimeYear": "99.27%",
     "time": 622,
     "timeDay": 1030,
-    "timeWeek": 804,
+    "timeWeek": 769,
     "timeMonth": 789,
     "timeYear": 637,
     "dailyMinutesDown": {
@@ -222,7 +222,7 @@
     "uptimeYear": "99.46%",
     "time": 1818,
     "timeDay": 1879,
-    "timeWeek": 2114,
+    "timeWeek": 2070,
     "timeMonth": 2224,
     "timeYear": 1911,
     "dailyMinutesDown": {
@@ -253,7 +253,7 @@
     "uptimeYear": "99.54%",
     "time": 593,
     "timeDay": 813,
-    "timeWeek": 806,
+    "timeWeek": 819,
     "timeMonth": 718,
     "timeYear": 598,
     "dailyMinutesDown": {
@@ -281,7 +281,7 @@
     "uptimeYear": "99.28%",
     "time": 571,
     "timeDay": 724,
-    "timeWeek": 684,
+    "timeWeek": 679,
     "timeMonth": 744,
     "timeYear": 595,
     "dailyMinutesDown": {
@@ -311,7 +311,7 @@
     "uptimeYear": "99.62%",
     "time": 684,
     "timeDay": 658,
-    "timeWeek": 818,
+    "timeWeek": 784,
     "timeMonth": 817,
     "timeYear": 705,
     "dailyMinutesDown": {
@@ -337,7 +337,7 @@
     "uptimeYear": "96.68%",
     "time": 1185,
     "timeDay": 892,
-    "timeWeek": 966,
+    "timeWeek": 942,
     "timeMonth": 1005,
     "timeYear": 1167,
     "dailyMinutesDown": {
@@ -384,7 +384,7 @@
     "uptimeYear": "99.39%",
     "time": 746,
     "timeDay": 702,
-    "timeWeek": 901,
+    "timeWeek": 869,
     "timeMonth": 926,
     "timeYear": 750,
     "dailyMinutesDown": {
@@ -415,7 +415,7 @@
     "uptimeYear": "99.64%",
     "time": 644,
     "timeDay": 670,
-    "timeWeek": 731,
+    "timeWeek": 733,
     "timeMonth": 700,
     "timeYear": 570,
     "dailyMinutesDown": {
@@ -432,15 +432,15 @@
     "url": "frohnmeyer-wds.de",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "mail-smtp",
-    "status": "down",
-    "uptime": "98.76%",
-    "uptimeDay": "90.75%",
-    "uptimeWeek": "85.66%",
-    "uptimeMonth": "81.60%",
-    "uptimeYear": "97.92%",
+    "status": "up",
+    "uptime": "98.74%",
+    "uptimeDay": "71.03%",
+    "uptimeWeek": "84.45%",
+    "uptimeMonth": "80.96%",
+    "uptimeYear": "97.86%",
     "time": 127,
-    "timeDay": 123,
-    "timeWeek": 136,
+    "timeDay": 114,
+    "timeWeek": 133,
     "timeMonth": 132,
     "timeYear": 128,
     "dailyMinutesDown": {
@@ -470,7 +470,7 @@
       "2026-12-16": 644,
       "2026-12-18": 401,
       "2026-12-19": 267,
-      "2026-12-23": 133
+      "2026-12-23": 417
     }
   },
   {
@@ -486,7 +486,7 @@
     "uptimeYear": "99.82%",
     "time": 427,
     "timeDay": 432,
-    "timeWeek": 487,
+    "timeWeek": 473,
     "timeMonth": 499,
     "timeYear": 433,
     "dailyMinutesDown": {
@@ -506,7 +506,7 @@
     "uptimeYear": "100.00%",
     "time": 291,
     "timeDay": 339,
-    "timeWeek": 343,
+    "timeWeek": 338,
     "timeMonth": 335,
     "timeYear": 298,
     "dailyMinutesDown": {}
