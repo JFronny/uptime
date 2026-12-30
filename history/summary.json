@@ -175,7 +175,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/ci.frohnmeyer-wds.de.ico",
     "slug": "woodpecker",
     "status": "up",
-    "uptime": "98.03%",
+    "uptime": "98.04%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -420,15 +420,15 @@
     "url": "frohnmeyer-wds.de",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "mail-smtp",
-    "status": "down",
-    "uptime": "98.72%",
-    "uptimeDay": "99.95%",
-    "uptimeWeek": "95.50%",
-    "uptimeMonth": "82.51%",
-    "uptimeYear": "97.80%",
+    "status": "up",
+    "uptime": "98.68%",
+    "uptimeDay": "67.05%",
+    "uptimeWeek": "92.15%",
+    "uptimeMonth": "81.43%",
+    "uptimeYear": "97.71%",
     "time": 127,
-    "timeDay": 145,
-    "timeWeek": 117,
+    "timeDay": 153,
+    "timeWeek": 124,
     "timeMonth": 131,
     "timeYear": 128,
     "dailyMinutesDown": {
@@ -461,7 +461,7 @@
       "2026-12-23": 417,
       "2026-12-25": 171,
       "2026-12-24": 146,
-      "2026-12-30": 1
+      "2026-12-30": 474
     }
   },
   {
