@@ -420,16 +420,16 @@
     "url": "frohnmeyer-wds.de",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "mail-smtp",
-    "status": "down",
-    "uptime": "98.68%",
-    "uptimeDay": "99.94%",
-    "uptimeWeek": "92.14%",
-    "uptimeMonth": "81.43%",
-    "uptimeYear": "97.71%",
+    "status": "up",
+    "uptime": "98.65%",
+    "uptimeDay": "77.68%",
+    "uptimeWeek": "89.65%",
+    "uptimeMonth": "80.70%",
+    "uptimeYear": "97.65%",
     "time": 127,
-    "timeDay": 117,
-    "timeWeek": 121,
-    "timeMonth": 131,
+    "timeDay": 109,
+    "timeWeek": 118,
+    "timeMonth": 130,
     "timeYear": 128,
     "dailyMinutesDown": {
       "2026-01-05": 960,
@@ -462,7 +462,7 @@
       "2026-12-25": 171,
       "2026-12-24": 146,
       "2026-12-30": 474,
-      "2026-12-31": 1
+      "2026-12-31": 321
     }
   },
   {
