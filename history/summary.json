@@ -46,7 +46,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/git.frohnmeyer-wds.de.ico",
     "slug": "gitea-helpdesk-issues",
     "status": "up",
-    "uptime": "98.87%",
+    "uptime": "98.88%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -420,14 +420,14 @@
     "url": "frohnmeyer-wds.de",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "mail-smtp",
-    "status": "up",
+    "status": "down",
     "uptime": "98.68%",
-    "uptimeDay": "67.05%",
-    "uptimeWeek": "92.15%",
+    "uptimeDay": "99.94%",
+    "uptimeWeek": "92.14%",
     "uptimeMonth": "81.43%",
     "uptimeYear": "97.71%",
     "time": 127,
-    "timeDay": 139,
+    "timeDay": 117,
     "timeWeek": 121,
     "timeMonth": 131,
     "timeYear": 128,
@@ -461,7 +461,8 @@
       "2026-12-23": 417,
       "2026-12-25": 171,
       "2026-12-24": 146,
-      "2026-12-30": 474
+      "2026-12-30": 474,
+      "2026-12-31": 1
     }
   },
   {
